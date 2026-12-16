@@ -14,7 +14,7 @@ replay SDK in `vendor/`). Local replay of the dev window showed chasing
 young or mature momentum bleeds — the crowd is exit liquidity — while
 one pattern paid: the **second wind**. A coin that already ran
 (virtual quote ≥ 36 SOL), pulled back 30–60% from its peak, and is
-rising again (≥ +10% over 75 slots, buy share ≥ 50%, ≥ 5 distinct
+rising again (≥ +10% over 75 slots, buy share ≥ 50%, ≥ 8 distinct
 buyers in 150 slots, creator has not sold) gets real size, up to
 0.35 SOL bounded by the 1%-of-real-reserve order cap.
 
@@ -25,6 +25,6 @@ distinct-coin count falls behind the 20-coin round-trip guardrail
 schedule, reserving position slots for second winds.
 
 Dev-window local grade (`grade-local`, process driver): net PnL
-+0.375 SOL, 49 distinct coins, max drawdown 2.0%, guardrails met.
++0.460 SOL, 46 distinct coins, max drawdown 1.9%, guardrails met.
 
 Paper money only; no real funds are traded.
