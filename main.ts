@@ -4,7 +4,7 @@
 // dev window showed chasing young/mature momentum bleeds (the crowd is
 // exit liquidity), while one pattern paid: a coin that already ran
 // (virtual quote >=36 SOL), pulled back 30-60% from its peak, and is
-// rising again (>=+10% over 75 slots, buy share >=50%, >=5 buyers in
+// rising again (>=+10% over 75 slots, buy share >=50%, >=8 buyers in
 // 150 slots) -- the second wind. Those get real size (up to 0.35 SOL,
 // bounded by the 1%-of-real-reserve order cap). Exits: -10% stop, 10%
 // trailing drop once +15% was seen, +60% steps trim 40%, stale/time
@@ -153,7 +153,7 @@ function onBatch(state: BotState, batch: Batch): OrderInput[] {
         && real >= 3 * SOL && real <= 60 * SOL && age <= 30_000) {
       const { buyVol, sellVol, buyers } = flow(inf.hist, slot, 150);
       const vel = velocity(inf.hist, slot, 75, vq);
-      if (buyVol + sellVol > 0 && buyers.size >= 5
+      if (buyVol + sellVol > 0 && buyers.size >= 8
           && buyVol / (buyVol + sellVol) >= 0.50
           && vel !== null && vel >= 0.10) {
         dips.push({ score: dropPeak + vel, mint });
